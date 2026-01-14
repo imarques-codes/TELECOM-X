@@ -1,4 +1,5 @@
 Análise de Evasão de Clientes (Churn) - Telecom X
+
 📝 Sobre o Projeto
 Este projeto consiste em uma análise exploratória de dados (EDA) focada em identificar os principais fatores que levam os clientes da Telecom X a cancelarem seus serviços. Através da visualização de dados e estatística descritiva, buscamos gerar insights para reduzir a taxa de churn e apoiar decisões estratégicas de retenção.
 
